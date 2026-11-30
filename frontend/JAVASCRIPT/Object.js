@@ -152,16 +152,118 @@
 
 // new laptop();.
 
-function laptop(brand, price) {
-  this.brand = brand; //Its like //* laptop.brand = "brand"
-  this.price = price;
-  console.log(this);
-}
+// function laptop(brand, price) {
+//   this.brand = brand; //Its like //* laptop.brand = "brand"
+//   this.price = price;
+//   console.log(this);
+// }
 
-new laptop("Hp", 82698);
+// new laptop("Hp", 82698);
 
-let a = () => {
-  console.log(this);
+// let a = () => {
+//   console.log(this);
+// };
+
+// new a();
+
+//? assign()
+
+// let mobile = {
+//   brand: "SamSung",
+//   price: 40000,
+// };
+
+// let sim = {
+//   name: "jio",
+//   type: "5G",
+// };
+
+//!merge sim ==> mobile
+// Object.assign(mobile, sim);
+// console.log(mobile); //? {brand: 'SamSung', price: 40000, name: 'jio', type: '5G'}
+
+// mobile.color = "red";
+// console.log(mobile);
+// console.log(sim);
+
+// //! Making new object by adding two or more object
+// let obj = Object.assign({}, mobile, sim);
+// console.log(mobile); //? {brand: 'SamSung', price: 40000}
+// console.log(sim); //? {name: 'jio', type: '5G'}
+// console.log(obj); //?{brand: 'SamSung', price: 40000, name: 'jio', type: '5G'}
+
+// let mobile = {
+//   brand: "SamSung",
+//   price: 50000,
+//   detais: function () {
+//     // console.log("Function Called");
+//     // console.log(mobile.brand);
+//     console.log(this.brand);
+//     console.log(this);
+//   },
+// };
+
+// // console.log(mobile.brand);
+// mobile.detais();
+
+// let mobile = {
+//   brand: "SamSung",
+//   price: 50000,
+//   detais: () => {
+//     // console.log(mobile.brand);
+//     console.log(this.brand);
+//     console.log(this);
+//   },
+// };
+
+// // console.log(mobile.brand);
+// mobile.detais();
+
+// console.log(mobile.brand.toUpperCase());
+
+let mobile = {
+  brand: "iphone",
+  price: 50000,
 };
 
-new a();
+let mobile2 = {
+  brand: "Samsung",
+  price: 40000,
+};
+
+function details(RAM, ROM) {
+  console.log(
+    `Mobile : ${this.brand} and Prices : ${this.price} RAM : ${RAM} and ROM : ${ROM}`,
+  );
+}
+
+// details.call(mobile, "10GB", "256GB");
+// details.call(mobile2, "10GB", "128GB");
+// details.apply(mobile, ["10GB", "256GB"]);
+// details.apply(mobile2, ["10GB", "128GB"]);
+let x = details.bind(mobile, "10GB", "256GB");
+x();
+
+let emp1 = {
+  name: "Ajay",
+  salary: 50000,
+};
+
+let emp2 = {
+  name: "Vijay",
+  salary: 45000,
+};
+
+let emp3 = {
+  name: "Ram",
+  salary: 55000,
+};
+
+function calculateSalary(bonus, pf) {
+  let total = this.salary + bonus - pf;
+  console.log(total);
+}
+
+calculateSalary.call(emp1, 5000, 3000);
+calculateSalary.call(emp2, 120, 2500);
+calculateSalary.call(emp3, 7000, 3500);

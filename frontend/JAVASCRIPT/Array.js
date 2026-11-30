@@ -360,8 +360,16 @@ let fruits = ["Mango", "Apple", "Banana", "Grapes", "Orange"];
 // console.log(Number(null)); //0
 // console.log([] + 1); //1
 // console.log(typeof ([] + 1)); //string
-console.log([10, 20] + 1); //10, 201 ==> "10, 20" + 1
+// console.log([10, 20] + 1); //! 10, 201 ==> "10, 20" + 1
 
-console.log([10, 20] + [30, 40]); //10, 2030, 40 ==> "10, 20" + "30, 40"
+// console.log([10, 20] + [30, 40]); //! 10, 2030, 40 ==> "10, 20" + "30, 40"
 
-console.log("10" - 1);
+// console.log([10] + 1); //! 101 ==> "10" + 1
+
+// console.log([10] - 1); //! 9 ==> Number("10") - 1
+
+// console.log([10] * 1); //! 10  ==> Number("10")
+
+// console.log([10] + true); //! 10true ==> "10" + true;
+
+// console.log([10] - true); //! NUmber("10" - 1) ===> 9
