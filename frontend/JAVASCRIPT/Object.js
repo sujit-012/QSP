@@ -221,49 +221,63 @@
 
 // console.log(mobile.brand.toUpperCase());
 
-let mobile = {
-  brand: "iphone",
-  price: 50000,
-};
+// let mobile = {
+//   brand: "iphone",
+//   price: 50000,
+// };
 
-let mobile2 = {
-  brand: "Samsung",
-  price: 40000,
-};
+// let mobile2 = {
+//   brand: "Samsung",
+//   price: 40000,
+// };
 
-function details(RAM, ROM) {
-  console.log(
-    `Mobile : ${this.brand} and Prices : ${this.price} RAM : ${RAM} and ROM : ${ROM}`,
-  );
-}
+// function details(RAM, ROM) {
+//   console.log(
+//     `Mobile : ${this.brand} and Prices : ${this.price} RAM : ${RAM} and ROM : ${ROM}`,
+//   );
+// }
 
 // details.call(mobile, "10GB", "256GB");
 // details.call(mobile2, "10GB", "128GB");
 // details.apply(mobile, ["10GB", "256GB"]);
 // details.apply(mobile2, ["10GB", "128GB"]);
-let x = details.bind(mobile, "10GB", "256GB");
-x();
+// let x = details.bind(mobile, "10GB", "256GB");
+// x();
 
-let emp1 = {
-  name: "Ajay",
-  salary: 50000,
+// let emp1 = {
+//   name: "Ajay",
+//   salary: 50000,
+// };
+
+// let emp2 = {
+//   name: "Vijay",
+//   salary: 45000,
+// };
+
+// let emp3 = {
+//   name: "Ram",
+//   salary: 55000,
+// };
+
+// function calculateSalary(bonus, pf) {
+//   let total = this.salary + bonus - pf;
+//   console.log(total);
+// }
+
+// calculateSalary.call(emp1, 5000, 3000);
+// calculateSalary.call(emp2, 120, 2500);
+// calculateSalary.call(emp3, 7000, 3500);
+
+let animal = {
+  name: "Dog",
+  eat() {
+    console.log("Animal is eating");
+  },
 };
 
-let emp2 = {
-  name: "Vijay",
-  salary: 45000,
-};
+animal.eat();
+console.log(animal.toString());
 
-let emp3 = {
-  name: "Ram",
-  salary: 55000,
-};
-
-function calculateSalary(bonus, pf) {
-  let total = this.salary + bonus - pf;
-  console.log(total);
-}
-
-calculateSalary.call(emp1, 5000, 3000);
-calculateSalary.call(emp2, 120, 2500);
-calculateSalary.call(emp3, 7000, 3500);
+console.log(animal);
+console.log(Object.getPrototypeOf(animal));
+console.log(animal.hasOwnProperty("name"));
