@@ -2,11 +2,13 @@ let login = () => {
   let info = document.getElementById("info").value;
   let pass = document.getElementById("pass").value;
 
-  let x = localStorage.getItem("email");
+  let a = JSON.parse(localStorage.getItem("User"));
+  console.log(a);
+  let x = a.email;
   console.log(x);
-  let y = localStorage.getItem("mobile");
+  let y = a.mobile;
   console.log(y);
-  let z = localStorage.getItem("password");
+  let z = a.password;
   console.log(z);
 
   if ((info == x || info == y) && pass == z) {

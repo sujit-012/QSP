@@ -268,16 +268,26 @@
 // calculateSalary.call(emp2, 120, 2500);
 // calculateSalary.call(emp3, 7000, 3500);
 
-let animal = {
-  name: "Dog",
-  eat() {
-    console.log("Animal is eating");
+// let animal = {
+//   name: "Dog",
+//   eat() {
+//     console.log("Animal is eating");
+//   },
+// };
+
+// animal.eat();
+// console.log(animal.toString());
+
+// console.log(animal);
+// console.log(Object.getPrototypeOf(animal));
+// console.log(animal.hasOwnProperty("name"));
+
+let user = {
+  name: "Rohan",
+  address: {
+    city: "pune",
   },
 };
 
-animal.eat();
-console.log(animal.toString());
-
-console.log(animal);
-console.log(Object.getPrototypeOf(animal));
-console.log(animal.hasOwnProperty("name"));
+console.log(user.address.city);
+console.log(user.address?.mobile); //? In UI it will not show undefined
