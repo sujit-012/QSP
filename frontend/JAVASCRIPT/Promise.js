@@ -211,8 +211,18 @@ async function recipesApi() {
 //? 2. setInterval
 
 //! setTimout
-setTimeout(() => {
-  console.log("Function Called");
-}, 3000);
+// let x = setTimeout(() => {
+//   console.log("Function Called");
+// }, 3000);
 
-clearTimeout(x);
+// clearTimeout(x);
+
+//! setInterval
+let x = 0;
+let timer = setInterval(() => {
+  x++;
+  console.log("Function is Called", x);
+  if (x == 5) {
+    clearInterval(timer);
+  }
+}, 1000);
