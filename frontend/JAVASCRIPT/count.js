@@ -51,19 +51,24 @@
 
 let x = document.getElementById("counter");
 let btn = document.getElementById("btn");
+
 let check = true;
+let interval;
 
 let start = () => {
-  let count = 0;
-
   if (check) {
-    setInterval(() => {
+    let count = 0;
+
+    interval = setInterval(() => {
       count++;
       x.innerText = count;
-      btn.innerText = "Stop";
-      check = false;
     }, 1000);
+
+    btn.innerText = "Stop";
+    check = false;
   } else {
-    clearInterval();
+    clearInterval(interval);
+    btn.innerText = "Start";
+    check = true;
   }
 };

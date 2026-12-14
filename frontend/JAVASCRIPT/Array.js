@@ -54,20 +54,20 @@
 // console.log(animals);
 
 // //! task
-let cart = [];
+// let cart = [];
 
-let showCart = () => console.log(cart);
+// let showCart = () => console.log(cart);
 
-let addProduct = () => {
-  let pro = document.getElementById("product").value;
+// let addProduct = () => {
+//   let pro = document.getElementById("product").value;
 
-  if (pro) {
-    cart.push(pro);
-    alert("Product added");
-  } else {
-    alert("Enter a product first");
-  }
-};
+//   if (pro) {
+//     cart.push(pro);
+//     alert("Product added");
+//   } else {
+//     alert("Enter a product first");
+//   }
+// };
 
 // let fruits = ["Mango", "Apple", "Banana", "Graph", "Orange"];
 
@@ -373,3 +373,12 @@ let fruits = ["Mango", "Apple", "Banana", "Grapes", "Orange"];
 // console.log([10] + true); //! 10true ==> "10" + true;
 
 // console.log([10] - true); //! NUmber("10" - 1) ===> 9
+
+const student = {
+  name: "sujit",
+  age: 22,
+};
+
+console.log(student.toString());
+console.log(Object.getPrototypeOf(student));
+console.log(student.hasOwnProperty("age"));
