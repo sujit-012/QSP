@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Online Shopping</title>
+
+    <link rel="stylesheet" href="./product.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav id="navbar">
+
+            <div class="logo">
+                <h2>Shop<span>Ease.</span></h2>
+            </div>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#products-section">Products</a>
+                <a href="#categories">Categories</a>
+                <a href="#footer">Contact</a>
+            </div>
+
+            <div class="nav-icons">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-cart-shopping" onclick="cart1()"></i>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section id="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">WELCOME TO SHOPEASE</p>
+
+            <h1>Discover Your<br>
+                <span>Perfect Style.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore amazing products, discover new collections
+                and enjoy shopping at the best prices.
+            </p>
+
+            <a href="#products-section" class="shop-btn">
+                Shop Now <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-circle">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section id="features">
+
+        <div class="feature">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+                <h4>Free Delivery</h4>
+                <p>On selected orders</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+                <h4>Secure Payment</h4>
+                <p>100% Secure Payment</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+                <h4>24/7 Support</h4>
+                <p>Dedicated Support</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i class="fa-solid fa-rotate-left"></i>
+            <div>
+                <h4>Easy Returns</h4>
+                <p>Hassle-free returns</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section id="categories">
+
+        <div class="section-heading">
+            <p>EXPLORE COLLECTIONS</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Beauty</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+                <h3>Fragrances</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-couch"></i>
+                <h3>Furniture</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <h3>Groceries</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+
+    <section id="products-section">
+
+        <div class="product-heading">
+
+            <div>
+                <p>OUR COLLECTION</p>
+                <h2>Explore Our Products</h2>
+                <span>Find the best products at amazing prices.</span>
+            </div>
+
+            <div class="filter-container">
+
+                <label for="filter">
+                    <i class="fa-solid fa-filter"></i> Filter Products
+                </label>
+
+                <select id="filter" onchange="filterProduct()">
+
+                    <option value="">All Propduct</option>
+
+                    <option value="low">Low to High Price</option>
+
+                    <option value="high">High to Low Price</option>
+
+                    <option value="Beauty">Beauty</option>
+
+                    <option value="Fragrances">Fragrances</option>
+
+                    <option value="Furniture">Furniture</option>
+
+                    <option value="Groceries">Groceries</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT CARDS WILL BE DISPLAYED HERE -->
+
+        <div id="box">
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>Shop<span>Ease.</span></h2>
+                <p>Your destination for smart and easy shopping.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#products-section">Products</a>
+                <a href="#categories">Categories</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: support@shopease.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 ShopEase. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="./product.js"></script>
+
+</body>
+
+</html>
