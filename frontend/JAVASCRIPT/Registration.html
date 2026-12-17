@@ -1,23 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
+
+    <title>ShopEase | Registration</title>
+
+    <link rel="stylesheet" href="./registration.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
-    <input type="email" placeholder="Enter an Email" id="email">
-    <br><br>
 
-    <input type="number" placeholder="Enter a Mobile Number" id="mobile">
-    <br><br>
+    <div class="auth-container">
 
-    <input type="password" placeholder="Enter a Password" id="pass">
-    <br><br>
- 
-    <button onclick="register()">Register</button>
-    <button onclick="login()">Login</button>
+        <div class="auth-card">
 
-    <script src="./Registration.js"></script>
+            <div class="logo">
+                Shop<span>Ease.</span>
+            </div>
+
+            <div class="auth-heading">
+
+                <h1>Create Account</h1>
+
+                <p>Join ShopEase and start shopping today!</p>
+
+            </div>
+
+            <form>
+
+                <div class="input-group">
+
+                    <label>Username</label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <input type="text"
+                            placeholder="Enter your username"
+                            id="userName">
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Email</label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input type="email"
+                            placeholder="Enter your email"
+                            id="email">
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Mobile</label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input type="text"
+                            placeholder="Enter your mobile number"
+                            id="mobile">
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password"
+                            placeholder="Enter your password"
+                            id="pass">
+
+                    </div>
+
+                </div>
+
+
+                <button id="btn">
+
+                    Create Account
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+
+            <div class="auth-footer">
+
+                <p>Already have an account?</p>
+
+                <a href="./proLogin.html">Login Now</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="./registration.js"></script>
+
 </body>
+
 </html>

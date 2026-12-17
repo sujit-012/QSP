@@ -139,3 +139,30 @@
 
 let x = document.getElementById("username");
 console.log(x);
+
+let sh = document.getElementById("showbtn");
+
+x.placeholder = "change Password";
+
+// console.log(typeof x.value);
+// x.value = "Sujit";
+
+x.type = "password";
+
+let textField = () => {
+  console.log(x.value);
+  // x.value = "";
+};
+
+let btn = true;
+let show = () => {
+  if (btn) {
+    x.type = "text";
+    sh.innerText = "Hide";
+    btn = false;
+  } else {
+    x.type = "password";
+    sh.innerText = "Show";
+    btn = true;
+  }
+};

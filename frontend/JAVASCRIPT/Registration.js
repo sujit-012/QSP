@@ -1,33 +1,39 @@
-let register = () => {
-  let email = document.getElementById("email").value;
-  let mob = document.getElementById("mobile").value;
-  let pass = document.getElementById("pass").value;
+let user = document.getElementById("userName");
+let email = document.getElementById("email");
+let mobile = document.getElementById("mobile");
+let pass = document.getElementById("pass");
+let btn = document.getElementById("btn");
 
-  let user = {};
-  user.email = email;
-  user.mobile = mob;
-  user.password = pass;
+console.log(user);
+console.log(email);
+console.log(mobile);
+console.log(pass);
+console.log(btn);
+let allUser = JSON.parse(localStorage.getItem("user")) || [];
 
-  let x = JSON.stringify(user);
-  localStorage.setItem("User", x);
+btn.addEventListener("click", (e) => {
+  e.preventDefault();
+  //   console.log(user.value);
+  //   console.log(email.value);
+  //   console.log(mobile.value);
+  //   console.log(pass.value);
 
-  // localStorage.clear();
-  if (email && mob >= 6000000000 && mob <= 9999999999 && pass) {
-    // localStorage.setItem("email", email);
-    // localStorage.setItem("mobile", mob);
-    // localStorage.setItem("password", pass);
-    // alert("Account created successfully");
-  } else if (!email) {
-    alert("Please enter the email");
-  } else if (!pass) {
-    alert("Enter a password");
+  if (user.value && email.value && mobile.value && pass.value) {
+    let user1 = {
+      userName: user.value,
+      email: email.value,
+      mobile: mobile.value,
+      password: pass.value,
+    };
+    allUser.push(user1);
+    console.log(allUser);
+    user.value = "";
+    email.value = "";
+    mobile.value = "";
+    pass.value = "";
+    localStorage.setItem("user", JSON.stringify(allUser));
+    window.location.href = "proLogin.html";
   } else {
-    alert("Enter a valid number");
+    alert("Enter all the field");
   }
-};
-
-let login = () => {
-  window.location.href = "login1.html";
-};
-
-// localStorage.clear();
+});

@@ -291,3 +291,5 @@ let user = {
 
 console.log(user.address.city);
 console.log(user.address?.mobile); //? In UI it will not show undefined
+
+// console.log(user.toString());
