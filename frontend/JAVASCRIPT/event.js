@@ -38,25 +38,63 @@
 //   console.log(pass.value);
 // });
 
-//! Event Propagation
-//? 1. Capturing Phase (grandParent => parent => child)
-//? 2. Target Phase
-//? 3. bubbling Phase (child => parent => grandParent)
-let grandParent = document.getElementById("grandParent");
-let parent = document.getElementById("parent");
-let child = document.getElementById("child");
+// //! Event Propagation
+// //? 1. Capturing Phase (grandParent => parent => child)
+// //? 2. Target Phase
+// //? 3. bubbling Phase (child => parent => grandParent)
+// let grandParent = document.getElementById("grandParent");
+// let parent = document.getElementById("parent");
+// let child = document.getElementById("child");
 
-grandParent.addEventListener("click", (e) => {
-  console.log("Grand Parent trigered");
-  e.stopPropagation();
-});
+// grandParent.addEventListener("click", (e) => {
+//   console.log("Grand Parent trigered");
+//   e.stopPropagation();
+// });
 
-parent.addEventListener("click", (e) => {
-  console.log("Parent element trigerred");
-  e.stopPropagation();
-});
+// parent.addEventListener(
+//   "click",
+//   (e) => {
+//     console.log("Parent element trigerred");
+//     e.stopPropagation();
+//   },
+//   true,
+// );
 
-child.addEventListener("click", (e) => {
-  console.log("child element trigerrend");
-  e.stopPropagation();
+// child.addEventListener("click", (e) => {
+//   console.log("child element trigerrend");
+//   e.stopPropagation();
+//});
+
+//! Event Delegation
+// let mango = document.getElementById("mango");
+// let apple = document.getElementById("apple");
+// let banana = document.getElementById("banana");
+
+// mango.addEventListener("click", (e) => {
+//   console.log(e.target.innerText);
+// });
+
+// apple.addEventListener("click", (e) => {
+//   console.log(e.target.innerText);
+// });
+
+// banana.addEventListener("click", (e) => {
+//   console.log(e.target.innerText);
+// });
+
+// let list = document.getElementById("list");
+
+// list.addEventListener("click", (e) => {
+//   console.log(e);
+//   console.log(e.target.innerText);
+// });
+
+//! Debouncing
+let search = document.getElementById("search");
+let timer;
+search.addEventListener("input", (e) => {
+  clearTimeout(timer);
+  timer = setTimeout(() => {
+    console.log(e.target.value);
+  }, 2000);
 });
